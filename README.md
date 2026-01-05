@@ -1,4 +1,4 @@
-# Hi, I'm Ola 👋
+# Hi, I'm Olaaminu 👋
 
 Privacy & Compliance Enthusiast | Portfolio Project
 
